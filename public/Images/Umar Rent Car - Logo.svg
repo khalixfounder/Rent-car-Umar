@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" role="img" aria-labelledby="title desc">
+  <title id="title">Umar Rent Car — UR logo</title>
+  <desc id="desc">Qora fonda sariq UR monogrammasi va Umar Rent Car yozuvi.</desc>
+  <rect width="640" height="200" rx="18" fill="#0A0A0A"/>
+  <text x="34" y="146" fill="#FFD60A" font-family="Arial, Helvetica, sans-serif" font-size="142" font-weight="900" letter-spacing="-13">UR</text>
+  <path d="M340 42v116" stroke="#FFD60A" stroke-width="3"/>
+  <text x="376" y="91" fill="#FFD60A" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="800" letter-spacing="3">UMAR</text>
+  <text x="378" y="134" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="5">RENT CAR</text>
+</svg>

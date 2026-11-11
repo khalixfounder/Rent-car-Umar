@@ -1,0 +1,10 @@
+node_modules
+dist
+data
+.demo
+.DS_Store
+*.tsbuildinfo
+.env
+.env.*
+*_test
+Umar Rent Car - Texnik Topshiriq.*

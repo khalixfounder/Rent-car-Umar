@@ -1,0 +1,82 @@
+{
+  "site": "https://rentcar-umar.uz",
+  "brand": "Umar Rent Car",
+  "uz": {
+    "locale": "uz_UZ",
+    "keywords": "avtomobil ijarasi Toshkent, mashina ijaraga olish Toshkent, rent a car Toshkent, avto ijara, mashina ijarasi",
+    "home": {
+      "title": "Toshkentda avtomobil ijarasi — Rent a car | Umar Rent Car",
+      "description": "Toshkentda mashina ijaraga olish: Cobalt, Malibu, Captiva va boshqa avtomobillar. Kunlik narxlar shahar, viloyat va O‘zbekiston bo‘ylab. Buyurtmani onlayn qoldiring.",
+      "h1": "Toshkentda avtomobil ijarasi",
+      "intro": "Umar Rent Car Toshkentda ekonom, biznes va premium avtomobillarni kunlik ijaraga beradi. Narxlar Toshkent shahri, Toshkent viloyati va boshqa viloyatlar uchun alohida ko‘rsatilgan."
+    },
+    "terms": {
+      "title": "Avtomobil ijarasi shartlari va depozit | Umar Rent Car",
+      "description": "Toshkentda avtomobil ijarasi shartlari: kunlik narx, depozit va uni qaytarish muddati, buyurtma berish tartibi. Savollaringizga javoblar.",
+      "h1": "Avtomobil ijarasi shartlari"
+    },
+    "contact": {
+      "title": "Aloqa: mashina ijarasi Toshkent | Umar Rent Car",
+      "description": "Umar Rent Car bilan bog‘laning: telefon, Telegram va ofis manzili. Toshkentda avtomobil ijarasi bo‘yicha savollarga javob beramiz.",
+      "h1": "Aloqa"
+    },
+    "car": {
+      "title": "{name} ijarasi Toshkentda | Umar Rent Car",
+      "description": "{name} ijaraga olish: Toshkentda kunlik narx {price}. Viloyatlar uchun narxlar, depozit va shartlar. Buyurtmani onlayn qoldiring.",
+      "keywords": "{name} ijarasi, {name} ijaraga olish Toshkent"
+    },
+    "notFound": { "title": "Sahifa topilmadi | Umar Rent Car", "h1": "Sahifa topilmadi" },
+    "perDay": "kuniga",
+    "som": "so‘m",
+    "agreed": "Kelishiladi",
+    "zones": ["Toshkent shahri", "Toshkent viloyati", "Boshqa viloyatlar"],
+    "carsHeading": "Ijaraga beriladigan avtomobillar",
+    "faqHeading": "Ko‘p beriladigan savollar",
+    "contactHeading": "Aloqa",
+    "faq": [
+      { "q": "Ijara narxi qanday hisoblanadi?", "a": "Narx bir kun uchun ko‘rsatilgan va avtomobil ishlatiladigan hududga bog‘liq: Toshkent shahri, Toshkent viloyati yoki boshqa viloyatlar. Yakuniy narxni operator tasdiqlaydi." },
+      { "q": "Depozit qachon qaytariladi?", "a": "Depozit avtomobil qaytarilgandan keyin {min}–{max} kun ichida to‘liq yoki qisman qaytariladi. Zarar, jarima yoki qarz bo‘lsa, shu summa depozitdan ushlab qolinadi." },
+      { "q": "Avtomobilni viloyatlarga olib chiqish mumkinmi?", "a": "Ha. Toshkent viloyati va boshqa viloyatlar uchun alohida narx belgilangan. Buyurtma berishda hududni tanlang." },
+      { "q": "Qanday buyurtma beraman?", "a": "Saytda avtomobil va sanani tanlab so‘rov qoldiring. Operator siz bilan bog‘lanib, mavjudlik va shartlarni tasdiqlaydi. So‘rov yuborish avtomatik bron emas." }
+    ]
+  },
+  "ru": {
+    "locale": "ru_RU",
+    "keywords": "аренда авто Ташкент, прокат автомобилей Ташкент, аренда машин Ташкент, rent a car Ташкент, аренда авто Узбекистан",
+    "home": {
+      "title": "Аренда авто в Ташкенте — прокат автомобилей | Umar Rent Car",
+      "description": "Аренда авто в Ташкенте: Cobalt, Malibu, Captiva и другие автомобили. Цены за сутки по городу, области и Узбекистану. Оставьте заявку онлайн.",
+      "h1": "Аренда авто в Ташкенте",
+      "intro": "Umar Rent Car сдаёт в аренду автомобили эконом, бизнес и премиум класса в Ташкенте. Цены указаны отдельно для Ташкента, Ташкентской области и других регионов."
+    },
+    "terms": {
+      "title": "Условия аренды автомобиля и депозит | Umar Rent Car",
+      "description": "Условия аренды авто в Ташкенте: цена за сутки, депозит и срок его возврата, порядок оформления заявки. Ответы на частые вопросы.",
+      "h1": "Условия аренды автомобиля"
+    },
+    "contact": {
+      "title": "Контакты: аренда авто в Ташкенте | Umar Rent Car",
+      "description": "Свяжитесь с Umar Rent Car: телефон, Telegram и адрес офиса. Ответим на вопросы об аренде автомобиля в Ташкенте.",
+      "h1": "Контакты"
+    },
+    "car": {
+      "title": "Аренда {name} в Ташкенте | Umar Rent Car",
+      "description": "Аренда {name}: цена в Ташкенте {price} в сутки. Цены для регионов, депозит и условия. Оставьте заявку онлайн.",
+      "keywords": "аренда {name}, прокат {name} Ташкент"
+    },
+    "notFound": { "title": "Страница не найдена | Umar Rent Car", "h1": "Страница не найдена" },
+    "perDay": "в сутки",
+    "som": "сум",
+    "agreed": "По договорённости",
+    "zones": ["Ташкент", "Ташкентская область", "Другие регионы"],
+    "carsHeading": "Автомобили в аренду",
+    "faqHeading": "Частые вопросы",
+    "contactHeading": "Контакты",
+    "faq": [
+      { "q": "Как рассчитывается цена аренды?", "a": "Цена указана за сутки и зависит от региона использования: Ташкент, Ташкентская область или другие регионы. Итоговую цену подтверждает оператор." },
+      { "q": "Когда возвращается депозит?", "a": "Депозит возвращается полностью или частично в течение {min}–{max} дней после возврата автомобиля. При ущербе, штрафе или задолженности эта сумма удерживается из депозита." },
+      { "q": "Можно ли выезжать в другие регионы?", "a": "Да. Для Ташкентской области и других регионов установлены отдельные цены. Выберите регион при оформлении заявки." },
+      { "q": "Как оформить заявку?", "a": "Выберите автомобиль и даты на сайте и оставьте заявку. Оператор свяжется с вами и подтвердит наличие и условия. Заявка не является автоматической бронью." }
+    ]
+  }
+}
