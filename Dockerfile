@@ -24,7 +24,6 @@ COPY src/seo-content.json ./src/seo-content.json
 COPY index.html ./index.html
 RUN mkdir -p /app/data && chown -R node:node /app/data
 USER node
-VOLUME ["/app/data"]
 EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
   CMD node -e "fetch('http://127.0.0.1:'+(process.env.PORT||3000)+'/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
