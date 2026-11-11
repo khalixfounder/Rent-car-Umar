@@ -13,7 +13,7 @@ RUN npm run build
 
 # ---- runtime: faqat production dependency + dist + server ----
 FROM node:20-alpine AS runtime
-ENV NODE_ENV=production PORT=3000
+ENV NODE_ENV=production
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev && npm cache clean --force

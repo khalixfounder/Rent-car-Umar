@@ -779,7 +779,8 @@ function clearDemo(actor) {
 
 async function route(req, res, path) {
   const method = req.method;
-  const ip = (process.env.TRUST_PROXY && req.headers["cf-connecting-ip"]) || (req.socket.remoteAddress ?? "unknown");
+  const forwarded = String(req.headers["x-forwarded-for"] ?? "").split(",")[0].trim();
+  const ip = (process.env.TRUST_PROXY && (req.headers["cf-connecting-ip"] || forwarded)) || (req.socket.remoteAddress ?? "unknown");
 
   if (method === "GET" && path === "/api/public/cars") return sendJson(res, 200, { data: publicCars() });
   if (method === "GET" && path === "/api/public/company") return sendJson(res, 200, { data: db().settings.find((item) => item.id === "company") ?? null });
