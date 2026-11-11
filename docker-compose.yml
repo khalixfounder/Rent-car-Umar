@@ -5,7 +5,7 @@ services:
     environment:
       PORT: "3000"
     volumes:
-      - ./data:/app/data
+      - app_data:/app/data
     restart: unless-stopped
     expose:
       - "3000"
@@ -17,8 +17,8 @@ services:
       - "80:80"
       - "443:443"
     volumes:
-      - ./certbot/www:/var/www/certbot
-      - ./certbot/conf:/etc/letsencrypt
+      - certbot_www:/var/www/certbot
+      - certbot_conf:/etc/letsencrypt
     depends_on:
       - app
     restart: unless-stopped
@@ -29,6 +29,11 @@ services:
     profiles: ["certbot"]
     env_file: .env
     volumes:
-      - ./certbot/www:/var/www/certbot
-      - ./certbot/conf:/etc/letsencrypt
+      - certbot_www:/var/www/certbot
+      - certbot_conf:/etc/letsencrypt
     entrypoint: ["/bin/sh", "-c", "certbot certonly --webroot -w /var/www/certbot -d $$DOMAIN --agree-tos --register-unsafely-without-email --non-interactive"]
+
+volumes:
+  app_data:
+  certbot_www:
+  certbot_conf:
