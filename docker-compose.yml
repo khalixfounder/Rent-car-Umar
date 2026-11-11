@@ -1,0 +1,34 @@
+services:
+  app:
+    build: .
+    env_file: .env
+    environment:
+      PORT: "3000"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+    expose:
+      - "3000"
+
+  nginx:
+    build: ./nginx
+    env_file: .env
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./certbot/www:/var/www/certbot
+      - ./certbot/conf:/etc/letsencrypt
+    depends_on:
+      - app
+    restart: unless-stopped
+
+  # Sertifikat olish: docker compose run --rm certbot
+  certbot:
+    image: certbot/certbot
+    profiles: ["certbot"]
+    env_file: .env
+    volumes:
+      - ./certbot/www:/var/www/certbot
+      - ./certbot/conf:/etc/letsencrypt
+    entrypoint: ["/bin/sh", "-c", "certbot certonly --webroot -w /var/www/certbot -d $$DOMAIN --agree-tos --register-unsafely-without-email --non-interactive"]
