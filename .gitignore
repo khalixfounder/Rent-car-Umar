@@ -9,3 +9,4 @@ data
 *_test
 Umar Rent Car - Texnik Topshiriq.*
 certbot
+!.env.example
